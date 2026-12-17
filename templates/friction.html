@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Friction Detection - ShopSense AI</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='css/friction.css') }}">
+</head>
+
+<body>
+
+<div class="page-container">
+
+    <header class="topbar">
+        <h2>🛍️ ShopSense <span>AI</span></h2>
+        <a href="/dashboard">← Dashboard</a>
+    </header>
+
+    <section class="heading">
+        <h1>🔍 AI Customer Friction Detection</h1>
+        <p>Discover problems affecting customer shopping experiences.</p>
+    </section>
+
+    <section class="friction-cards">
+
+        <div class="friction-card pink">
+            <div>💳</div>
+            <h3>Payment Problems</h3>
+            <h2 id="paymentCount">0</h2>
+            <p>Customers with failed payments</p>
+        </div>
+
+        <div class="friction-card blue">
+            <div>🚚</div>
+            <h3>Delivery Concerns</h3>
+            <h2 id="deliveryCount">0</h2>
+            <p>Customers with delivery concerns</p>
+        </div>
+
+        <div class="friction-card orange">
+            <div>❓</div>
+            <h3>Product Confusion</h3>
+            <h2 id="confusionCount">0</h2>
+            <p>Customers reporting confusion</p>
+        </div>
+
+        <div class="friction-card green">
+            <div>🛒</div>
+            <h3>Cart Abandonment</h3>
+            <h2 id="abandonmentCount">0</h2>
+            <p>Customers who did not purchase</p>
+        </div>
+
+    </section>
+
+    <section class="analysis-panel">
+
+        <h2>Friction Analysis Report</h2>
+
+        <div id="frictionResults">
+            Loading friction analysis...
+        </div>
+
+    </section>
+
+</div>
+
+<script src="{{ url_for('static', filename='js/friction.js') }}"></script>
+
+</body>
+</html>

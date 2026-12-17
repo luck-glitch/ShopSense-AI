@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Recovery Recommendations - ShopSense AI</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='css/recovery.css') }}">
+</head>
+
+<body>
+
+<div class="page-container">
+
+    <header class="topbar">
+        <h2>🛍️ ShopSense <span>AI</span></h2>
+        <a href="/dashboard">← Dashboard</a>
+    </header>
+
+    <section class="heading">
+
+        <h1>💡 Smart Recovery Recommendations</h1>
+
+        <p>
+            Discover intelligent actions to improve customer experience
+            and reduce shopping drop-offs.
+        </p>
+
+    </section>
+
+    <section class="recovery-banner">
+
+        <div>
+            <h2>Turn Lost Opportunities into Successful Purchases!</h2>
+
+            <p>
+                Use customer insights to choose suitable recovery actions.
+            </p>
+        </div>
+
+        <div class="banner-icon">🚀 🛍️</div>
+
+    </section>
+
+    <section class="recommendation-section">
+
+        <h2>Recommended Recovery Actions</h2>
+
+        <div class="recommendation-grid" id="recommendationList">
+
+            <p>Loading recommendations...</p>
+
+        </div>
+
+    </section>
+
+    <section class="strategy-panel">
+
+        <h2>Recovery Strategy Guide</h2>
+
+        <div class="strategy-grid">
+
+            <div>
+                <span>💳</span>
+                <h3>Payment Recovery</h3>
+                <p>Help customers complete failed transactions.</p>
+            </div>
+
+            <div>
+                <span>🚚</span>
+                <h3>Delivery Support</h3>
+                <p>Give clear shipping and delivery information.</p>
+            </div>
+
+            <div>
+                <span>🛒</span>
+                <h3>Cart Recovery</h3>
+                <p>Encourage customers to complete their purchases.</p>
+            </div>
+
+            <div>
+                <span>💬</span>
+                <h3>Customer Support</h3>
+                <p>Help customers understand products and services.</p>
+            </div>
+
+        </div>
+
+    </section>
+
+</div>
+
+<script src="{{ url_for('static', filename='js/recovery.js') }}"></script>
+
+</body>
+</html>

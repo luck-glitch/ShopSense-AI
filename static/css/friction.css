@@ -1,0 +1,133 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+    background: #f5f2fc;
+    color: #30204e;
+}
+
+.page-container {
+    padding: 30px 5%;
+}
+
+.topbar {
+    background: white;
+    padding: 20px;
+    border-radius: 15px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.topbar span {
+    color: #8549e5;
+}
+
+.topbar a {
+    color: #7540d2;
+    text-decoration: none;
+}
+
+.heading {
+    margin: 35px 0;
+}
+
+.heading h1 {
+    font-size: 28px;
+    color: #39206c;
+}
+
+.heading p {
+    color: #888;
+    margin-top: 10px;
+}
+
+.friction-cards {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.friction-card {
+    background: white;
+    padding: 25px;
+    border-radius: 18px;
+    box-shadow: 0 5px 20px #ddd;
+}
+
+.friction-card div {
+    font-size: 35px;
+}
+
+.friction-card h3 {
+    font-size: 15px;
+    margin: 15px 0;
+}
+
+.friction-card h2 {
+    font-size: 30px;
+}
+
+.friction-card p {
+    color: #888;
+    font-size: 12px;
+    margin-top: 10px;
+}
+
+.pink {
+    border-bottom: 5px solid #eb5997;
+}
+
+.blue {
+    border-bottom: 5px solid #4097e8;
+}
+
+.orange {
+    border-bottom: 5px solid #f39a42;
+}
+
+.green {
+    border-bottom: 5px solid #34b889;
+}
+
+.analysis-panel {
+    margin-top: 30px;
+    padding: 30px;
+    background: white;
+    border-radius: 18px;
+    box-shadow: 0 5px 20px #ddd;
+}
+
+.analysis-panel h2 {
+    margin-bottom: 25px;
+}
+
+.analysis-item {
+    margin-bottom: 25px;
+}
+
+.analysis-item h4 {
+    margin-bottom: 10px;
+}
+
+.analysis-track {
+    height: 12px;
+    background: #eee;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+.analysis-fill {
+    height: 100%;
+    background: linear-gradient(90deg, #7544df, #d17de8);
+    border-radius: 20px;
+}
+
+@media(max-width: 800px) {
+    .friction-cards {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}

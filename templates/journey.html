@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Customer Journey - ShopSense AI</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='css/journey.css') }}">
+</head>
+<body>
+
+<div class="page-container">
+
+    <header class="topbar">
+        <h2>🛍️ ShopSense <span>AI</span></h2>
+        <a href="/dashboard">← Back to Dashboard</a>
+    </header>
+
+    <section class="page-heading">
+        <h1>🛒 Customer Journey Tracking</h1>
+        <p>Understand how customers interact with your online store.</p>
+    </section>
+
+    <section class="journey-stats">
+
+        <div class="stat">
+            <h3>Total Customers</h3>
+            <h2 id="totalCustomers">0</h2>
+        </div>
+
+        <div class="stat">
+            <h3>Product Views</h3>
+            <h2 id="productViews">0</h2>
+        </div>
+
+        <div class="stat">
+            <h3>Cart Additions</h3>
+            <h2 id="cartAdditions">0</h2>
+        </div>
+
+        <div class="stat">
+            <h3>Completed Purchases</h3>
+            <h2 id="purchases">0</h2>
+        </div>
+
+    </section>
+
+    <section class="journey-panel">
+
+        <div class="table-heading">
+            <h2>Customer Journey Records</h2>
+
+            <input type="text"
+                   id="searchJourney"
+                   placeholder="Search customer ID...">
+        </div>
+
+        <div class="table-wrapper">
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>Customer ID</th>
+                        <th>Product Views</th>
+                        <th>Cart Added</th>
+                        <th>Checkout</th>
+                        <th>Payment</th>
+                        <th>Delivery Concern</th>
+                        <th>Feedback</th>
+                        <th>Purchase</th>
+                    </tr>
+                </thead>
+
+                <tbody id="journeyTable">
+                    <tr>
+                        <td colspan="8">Loading customer journeys...</td>
+                    </tr>
+                </tbody>
+
+            </table>
+
+        </div>
+
+    </section>
+
+</div>
+
+<script src="{{ url_for('static', filename='js/journey.js') }}"></script>
+
+</body>
+</html>

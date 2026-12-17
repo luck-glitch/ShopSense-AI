@@ -1,0 +1,501 @@
+Customer_ID,Product_Views,Cart_Added,Checkout_Started,Payment_Status,Delivery_Concern,Customer_Feedback,Purchase_Completed
+CUST0001,7,No,No,Not Attempted,Yes,Product Confusion,No
+CUST0002,5,Yes,Yes,Success,No,Product Confusion,Yes
+CUST0003,3,Yes,No,Not Attempted,No,Neutral,No
+CUST0004,2,Yes,Yes,Success,No,Positive,Yes
+CUST0005,3,Yes,No,Not Attempted,No,Positive,No
+CUST0006,3,Yes,Yes,Success,No,Neutral,No
+CUST0007,9,Yes,Yes,Success,No,Product Confusion,Yes
+CUST0008,3,No,No,Not Attempted,No,Product Confusion,No
+CUST0009,4,Yes,Yes,Success,No,Neutral,Yes
+CUST0010,2,Yes,No,Not Attempted,No,Negative,No
+CUST0011,8,Yes,Yes,Not Attempted,No,Positive,No
+CUST0012,2,Yes,Yes,Not Attempted,No,Positive,No
+CUST0013,9,Yes,Yes,Success,No,Product Confusion,Yes
+CUST0014,8,Yes,Yes,Success,No,Neutral,Yes
+CUST0015,7,Yes,No,Not Attempted,No,Product Confusion,No
+CUST0016,2,Yes,Yes,Success,No,Neutral,Yes
+CUST0017,3,Yes,Yes,Success,No,Negative,Yes
+CUST0018,7,Yes,Yes,Success,Yes,Product Confusion,Yes
+CUST0019,7,Yes,Yes,Success,No,Negative,Yes
+CUST0020,4,No,No,Not Attempted,No,Negative,No
+CUST0021,6,No,No,Not Attempted,No,Neutral,No
+CUST0022,9,Yes,Yes,Success,No,Product Confusion,Yes
+CUST0023,7,No,No,Not Attempted,No,Positive,No
+CUST0024,1,Yes,Yes,Failed,No,Negative,No
+CUST0025,6,Yes,Yes,Success,No,Negative,Yes
+CUST0026,6,Yes,Yes,Success,No,Product Confusion,Yes
+CUST0027,7,Yes,Yes,Success,No,Neutral,Yes
+CUST0028,6,Yes,Yes,Success,No,Neutral,Yes
+CUST0029,6,Yes,Yes,Failed,Yes,Negative,No
+CUST0030,6,Yes,Yes,Success,Yes,Positive,Yes
+CUST0031,9,Yes,Yes,Success,No,Negative,Yes
+CUST0032,3,No,No,Not Attempted,No,Negative,No
+CUST0033,4,No,No,Not Attempted,No,Negative,No
+CUST0034,2,No,No,Not Attempted,No,Positive,No
+CUST0035,9,Yes,Yes,Success,Yes,Product Confusion,Yes
+CUST0036,9,Yes,Yes,Not Attempted,No,Positive,No
+CUST0037,5,No,No,Not Attempted,Yes,Positive,No
+CUST0038,3,No,No,Not Attempted,No,Product Confusion,No
+CUST0039,8,Yes,No,Not Attempted,No,Positive,No
+CUST0040,8,No,No,Not Attempted,No,Neutral,No
+CUST0041,3,Yes,No,Not Attempted,No,Neutral,No
+CUST0042,2,Yes,Yes,Not Attempted,Yes,Product Confusion,No
+CUST0043,1,Yes,Yes,Success,No,Product Confusion,Yes
+CUST0044,1,Yes,Yes,Success,No,Neutral,Yes
+CUST0045,3,No,No,Not Attempted,No,Neutral,No
+CUST0046,5,Yes,Yes,Success,No,Negative,Yes
+CUST0047,4,Yes,Yes,Success,No,Positive,No
+CUST0048,6,Yes,Yes,Not Attempted,No,Positive,No
+CUST0049,3,No,No,Not Attempted,Yes,Positive,No
+CUST0050,5,Yes,Yes,Success,No,Neutral,Yes
+CUST0051,3,Yes,Yes,Success,Yes,Negative,No
+CUST0052,2,Yes,No,Not Attempted,Yes,Neutral,No
+CUST0053,7,Yes,No,Not Attempted,No,Positive,No
+CUST0054,8,No,No,Not Attempted,No,Positive,No
+CUST0055,4,No,No,Not Attempted,No,Product Confusion,No
+CUST0056,3,Yes,Yes,Success,Yes,Positive,Yes
+CUST0057,6,Yes,Yes,Success,No,Product Confusion,Yes
+CUST0058,5,Yes,No,Not Attempted,Yes,Positive,No
+CUST0059,7,Yes,Yes,Success,No,Product Confusion,Yes
+CUST0060,2,Yes,Yes,Failed,No,Product Confusion,No
+CUST0061,7,Yes,Yes,Success,No,Positive,Yes
+CUST0062,1,Yes,Yes,Success,No,Positive,Yes
+CUST0063,7,Yes,Yes,Success,No,Negative,Yes
+CUST0064,5,Yes,Yes,Success,No,Neutral,Yes
+CUST0065,4,Yes,Yes,Failed,No,Product Confusion,No
+CUST0066,1,Yes,Yes,Success,No,Product Confusion,No
+CUST0067,3,Yes,No,Not Attempted,No,Product Confusion,No
+CUST0068,8,No,No,Not Attempted,No,Product Confusion,No
+CUST0069,4,Yes,Yes,Success,No,Positive,Yes
+CUST0070,3,No,No,Not Attempted,No,Negative,No
+CUST0071,2,Yes,Yes,Success,No,Neutral,Yes
+CUST0072,2,Yes,Yes,Success,No,Product Confusion,Yes
+CUST0073,4,Yes,No,Not Attempted,No,Positive,No
+CUST0074,9,Yes,Yes,Success,No,Product Confusion,Yes
+CUST0075,8,No,No,Not Attempted,No,Product Confusion,No
+CUST0076,1,Yes,Yes,Success,No,Product Confusion,Yes
+CUST0077,9,Yes,No,Not Attempted,No,Product Confusion,No
+CUST0078,9,No,No,Not Attempted,No,Product Confusion,No
+CUST0079,4,Yes,Yes,Success,No,Negative,Yes
+CUST0080,5,No,No,Not Attempted,No,Positive,No
+CUST0081,7,Yes,Yes,Success,No,Negative,Yes
+CUST0082,2,No,No,Not Attempted,No,Neutral,No
+CUST0083,1,Yes,Yes,Success,No,Neutral,Yes
+CUST0084,2,Yes,Yes,Not Attempted,No,Positive,No
+CUST0085,6,No,No,Not Attempted,No,Positive,No
+CUST0086,4,Yes,Yes,Success,No,Neutral,Yes
+CUST0087,3,Yes,Yes,Success,Yes,Product Confusion,Yes
+CUST0088,8,Yes,Yes,Success,No,Negative,Yes
+CUST0089,1,Yes,Yes,Success,No,Positive,Yes
+CUST0090,5,Yes,No,Not Attempted,No,Product Confusion,No
+CUST0091,3,Yes,Yes,Success,No,Positive,Yes
+CUST0092,5,Yes,Yes,Success,No,Product Confusion,No
+CUST0093,8,Yes,Yes,Success,No,Product Confusion,Yes
+CUST0094,2,Yes,Yes,Success,Yes,Positive,Yes
+CUST0095,1,Yes,Yes,Success,Yes,Neutral,Yes
+CUST0096,2,Yes,Yes,Not Attempted,Yes,Neutral,No
+CUST0097,2,Yes,Yes,Success,No,Negative,Yes
+CUST0098,1,Yes,Yes,Success,No,Positive,Yes
+CUST0099,2,Yes,Yes,Success,No,Positive,Yes
+CUST0100,5,No,No,Not Attempted,No,Positive,No
+CUST0101,5,No,No,Not Attempted,No,Positive,No
+CUST0102,5,Yes,Yes,Not Attempted,No,Neutral,No
+CUST0103,1,Yes,Yes,Success,No,Neutral,Yes
+CUST0104,6,No,No,Not Attempted,No,Product Confusion,No
+CUST0105,1,Yes,Yes,Failed,No,Product Confusion,No
+CUST0106,7,No,No,Not Attempted,No,Neutral,No
+CUST0107,3,No,No,Not Attempted,No,Neutral,No
+CUST0108,6,Yes,Yes,Success,No,Positive,Yes
+CUST0109,6,Yes,No,Not Attempted,No,Neutral,No
+CUST0110,3,Yes,No,Not Attempted,No,Positive,No
+CUST0111,1,Yes,Yes,Not Attempted,No,Positive,No
+CUST0112,3,Yes,Yes,Success,No,Product Confusion,Yes
+CUST0113,8,Yes,Yes,Failed,No,Product Confusion,No
+CUST0114,2,Yes,Yes,Failed,No,Neutral,No
+CUST0115,6,Yes,Yes,Success,No,Neutral,Yes
+CUST0116,9,Yes,Yes,Success,Yes,Product Confusion,Yes
+CUST0117,1,Yes,No,Not Attempted,No,Positive,No
+CUST0118,4,Yes,Yes,Success,No,Product Confusion,Yes
+CUST0119,2,No,No,Not Attempted,Yes,Product Confusion,No
+CUST0120,3,No,No,Not Attempted,No,Neutral,No
+CUST0121,2,Yes,Yes,Success,No,Neutral,Yes
+CUST0122,7,Yes,Yes,Success,No,Product Confusion,Yes
+CUST0123,9,Yes,No,Not Attempted,No,Negative,No
+CUST0124,4,Yes,Yes,Success,Yes,Positive,Yes
+CUST0125,5,Yes,Yes,Success,No,Positive,Yes
+CUST0126,9,Yes,Yes,Success,Yes,Negative,Yes
+CUST0127,8,No,No,Not Attempted,Yes,Negative,No
+CUST0128,8,Yes,No,Not Attempted,No,Product Confusion,No
+CUST0129,4,Yes,No,Not Attempted,No,Neutral,No
+CUST0130,3,No,No,Not Attempted,No,Negative,No
+CUST0131,8,Yes,No,Not Attempted,Yes,Neutral,No
+CUST0132,6,No,No,Not Attempted,Yes,Product Confusion,No
+CUST0133,1,Yes,Yes,Failed,Yes,Neutral,No
+CUST0134,4,Yes,Yes,Success,No,Neutral,Yes
+CUST0135,2,Yes,No,Not Attempted,No,Positive,No
+CUST0136,9,No,No,Not Attempted,No,Product Confusion,No
+CUST0137,6,Yes,Yes,Not Attempted,No,Product Confusion,No
+CUST0138,2,Yes,Yes,Not Attempted,Yes,Negative,No
+CUST0139,1,No,No,Not Attempted,No,Product Confusion,No
+CUST0140,8,No,No,Not Attempted,No,Product Confusion,No
+CUST0141,3,Yes,No,Not Attempted,No,Neutral,No
+CUST0142,4,Yes,Yes,Success,No,Product Confusion,Yes
+CUST0143,3,Yes,Yes,Success,No,Negative,Yes
+CUST0144,7,Yes,Yes,Success,No,Negative,Yes
+CUST0145,7,No,No,Not Attempted,No,Product Confusion,No
+CUST0146,1,Yes,No,Not Attempted,No,Neutral,No
+CUST0147,9,Yes,Yes,Success,No,Neutral,Yes
+CUST0148,5,No,No,Not Attempted,No,Neutral,No
+CUST0149,4,Yes,Yes,Success,No,Product Confusion,Yes
+CUST0150,2,Yes,Yes,Success,No,Product Confusion,Yes
+CUST0151,8,Yes,Yes,Success,Yes,Positive,No
+CUST0152,8,Yes,Yes,Success,No,Product Confusion,Yes
+CUST0153,4,No,No,Not Attempted,Yes,Negative,No
+CUST0154,1,Yes,Yes,Success,No,Neutral,Yes
+CUST0155,7,Yes,Yes,Success,No,Positive,Yes
+CUST0156,6,Yes,Yes,Success,No,Product Confusion,Yes
+CUST0157,9,Yes,Yes,Success,No,Neutral,Yes
+CUST0158,7,Yes,Yes,Success,No,Negative,Yes
+CUST0159,6,Yes,Yes,Success,No,Negative,No
+CUST0160,6,Yes,Yes,Success,No,Product Confusion,No
+CUST0161,6,No,No,Not Attempted,No,Product Confusion,No
+CUST0162,1,Yes,Yes,Success,No,Neutral,Yes
+CUST0163,1,Yes,Yes,Success,No,Negative,Yes
+CUST0164,2,Yes,Yes,Success,Yes,Positive,Yes
+CUST0165,8,No,No,Not Attempted,No,Product Confusion,No
+CUST0166,3,Yes,Yes,Success,No,Positive,Yes
+CUST0167,8,Yes,Yes,Success,Yes,Neutral,Yes
+CUST0168,9,No,No,Not Attempted,Yes,Positive,No
+CUST0169,8,Yes,Yes,Success,No,Product Confusion,Yes
+CUST0170,4,Yes,Yes,Success,Yes,Negative,Yes
+CUST0171,1,Yes,Yes,Success,No,Neutral,Yes
+CUST0172,1,No,No,Not Attempted,No,Neutral,No
+CUST0173,2,Yes,Yes,Failed,No,Product Confusion,No
+CUST0174,9,Yes,Yes,Not Attempted,No,Product Confusion,No
+CUST0175,1,No,No,Not Attempted,No,Neutral,No
+CUST0176,7,No,No,Not Attempted,No,Negative,No
+CUST0177,1,Yes,Yes,Success,Yes,Negative,Yes
+CUST0178,4,Yes,No,Not Attempted,No,Positive,No
+CUST0179,6,No,No,Not Attempted,Yes,Product Confusion,No
+CUST0180,9,Yes,Yes,Success,Yes,Neutral,Yes
+CUST0181,6,Yes,No,Not Attempted,No,Product Confusion,No
+CUST0182,2,Yes,Yes,Success,No,Product Confusion,No
+CUST0183,2,Yes,Yes,Success,Yes,Positive,Yes
+CUST0184,8,Yes,No,Not Attempted,No,Product Confusion,No
+CUST0185,3,No,No,Not Attempted,No,Product Confusion,No
+CUST0186,6,Yes,Yes,Success,Yes,Product Confusion,Yes
+CUST0187,1,Yes,Yes,Success,Yes,Positive,Yes
+CUST0188,8,No,No,Not Attempted,No,Negative,No
+CUST0189,8,Yes,Yes,Failed,No,Product Confusion,No
+CUST0190,3,Yes,Yes,Success,No,Positive,Yes
+CUST0191,1,No,No,Not Attempted,No,Negative,No
+CUST0192,8,No,No,Not Attempted,No,Positive,No
+CUST0193,7,No,No,Not Attempted,No,Product Confusion,No
+CUST0194,9,No,No,Not Attempted,No,Negative,No
+CUST0195,9,No,No,Not Attempted,Yes,Neutral,No
+CUST0196,7,No,No,Not Attempted,No,Neutral,No
+CUST0197,7,Yes,Yes,Success,No,Negative,No
+CUST0198,2,No,No,Not Attempted,Yes,Negative,No
+CUST0199,2,Yes,Yes,Success,No,Positive,Yes
+CUST0200,2,No,No,Not Attempted,No,Neutral,No
+CUST0201,7,Yes,Yes,Failed,No,Neutral,No
+CUST0202,9,No,No,Not Attempted,No,Positive,No
+CUST0203,2,Yes,No,Not Attempted,Yes,Negative,No
+CUST0204,2,No,No,Not Attempted,No,Negative,No
+CUST0205,4,Yes,Yes,Success,No,Product Confusion,Yes
+CUST0206,9,No,No,Not Attempted,No,Negative,No
+CUST0207,4,No,No,Not Attempted,Yes,Negative,No
+CUST0208,8,Yes,Yes,Success,Yes,Neutral,Yes
+CUST0209,9,Yes,Yes,Success,No,Positive,No
+CUST0210,6,No,No,Not Attempted,No,Product Confusion,No
+CUST0211,2,Yes,No,Not Attempted,Yes,Product Confusion,No
+CUST0212,6,Yes,Yes,Success,Yes,Positive,Yes
+CUST0213,3,No,No,Not Attempted,No,Neutral,No
+CUST0214,7,No,No,Not Attempted,No,Neutral,No
+CUST0215,1,Yes,Yes,Failed,No,Product Confusion,No
+CUST0216,3,No,No,Not Attempted,Yes,Product Confusion,No
+CUST0217,9,Yes,Yes,Success,No,Product Confusion,Yes
+CUST0218,9,Yes,No,Not Attempted,Yes,Negative,No
+CUST0219,8,No,No,Not Attempted,No,Neutral,No
+CUST0220,8,Yes,Yes,Success,No,Positive,Yes
+CUST0221,5,No,No,Not Attempted,Yes,Positive,No
+CUST0222,3,No,No,Not Attempted,No,Neutral,No
+CUST0223,8,Yes,Yes,Failed,No,Product Confusion,No
+CUST0224,1,Yes,Yes,Success,No,Product Confusion,Yes
+CUST0225,6,Yes,No,Not Attempted,No,Positive,No
+CUST0226,3,No,No,Not Attempted,Yes,Product Confusion,No
+CUST0227,5,No,No,Not Attempted,Yes,Product Confusion,No
+CUST0228,2,No,No,Not Attempted,No,Negative,No
+CUST0229,2,Yes,Yes,Not Attempted,No,Negative,No
+CUST0230,2,Yes,Yes,Failed,Yes,Neutral,No
+CUST0231,7,Yes,No,Not Attempted,No,Product Confusion,No
+CUST0232,5,Yes,No,Not Attempted,No,Neutral,No
+CUST0233,4,Yes,Yes,Success,No,Neutral,Yes
+CUST0234,8,Yes,No,Not Attempted,No,Positive,No
+CUST0235,4,Yes,Yes,Success,No,Negative,Yes
+CUST0236,3,Yes,Yes,Success,No,Negative,Yes
+CUST0237,9,Yes,No,Not Attempted,No,Product Confusion,No
+CUST0238,2,No,No,Not Attempted,Yes,Negative,No
+CUST0239,3,No,No,Not Attempted,Yes,Product Confusion,No
+CUST0240,5,No,No,Not Attempted,No,Product Confusion,No
+CUST0241,6,No,No,Not Attempted,No,Negative,No
+CUST0242,1,Yes,Yes,Success,No,Product Confusion,Yes
+CUST0243,2,No,No,Not Attempted,No,Product Confusion,No
+CUST0244,9,No,No,Not Attempted,No,Negative,No
+CUST0245,2,No,No,Not Attempted,No,Product Confusion,No
+CUST0246,5,No,No,Not Attempted,No,Product Confusion,No
+CUST0247,9,Yes,Yes,Success,No,Product Confusion,Yes
+CUST0248,9,Yes,Yes,Success,No,Product Confusion,Yes
+CUST0249,1,Yes,Yes,Success,No,Product Confusion,Yes
+CUST0250,9,No,No,Not Attempted,No,Product Confusion,No
+CUST0251,6,No,No,Not Attempted,Yes,Product Confusion,No
+CUST0252,9,Yes,Yes,Success,No,Product Confusion,Yes
+CUST0253,2,Yes,Yes,Success,Yes,Product Confusion,Yes
+CUST0254,6,Yes,No,Not Attempted,Yes,Neutral,No
+CUST0255,2,No,No,Not Attempted,Yes,Product Confusion,No
+CUST0256,1,No,No,Not Attempted,Yes,Negative,No
+CUST0257,6,Yes,Yes,Success,No,Product Confusion,Yes
+CUST0258,2,Yes,No,Not Attempted,No,Negative,No
+CUST0259,7,Yes,Yes,Success,No,Negative,Yes
+CUST0260,9,Yes,Yes,Success,No,Positive,Yes
+CUST0261,3,Yes,No,Not Attempted,No,Product Confusion,No
+CUST0262,7,Yes,Yes,Success,No,Positive,Yes
+CUST0263,8,No,No,Not Attempted,No,Neutral,No
+CUST0264,3,Yes,Yes,Success,No,Neutral,Yes
+CUST0265,5,No,No,Not Attempted,No,Product Confusion,No
+CUST0266,5,Yes,Yes,Not Attempted,Yes,Positive,No
+CUST0267,3,Yes,Yes,Success,No,Neutral,Yes
+CUST0268,4,Yes,Yes,Success,Yes,Positive,No
+CUST0269,2,Yes,Yes,Success,No,Negative,Yes
+CUST0270,2,Yes,No,Not Attempted,No,Neutral,No
+CUST0271,6,No,No,Not Attempted,No,Product Confusion,No
+CUST0272,7,Yes,Yes,Success,No,Neutral,Yes
+CUST0273,3,Yes,Yes,Failed,Yes,Positive,No
+CUST0274,7,Yes,Yes,Success,No,Neutral,Yes
+CUST0275,9,Yes,Yes,Success,Yes,Product Confusion,Yes
+CUST0276,9,Yes,Yes,Success,No,Product Confusion,Yes
+CUST0277,6,Yes,Yes,Success,No,Product Confusion,Yes
+CUST0278,1,Yes,Yes,Not Attempted,No,Positive,No
+CUST0279,3,Yes,Yes,Not Attempted,No,Negative,No
+CUST0280,2,Yes,No,Not Attempted,No,Product Confusion,No
+CUST0281,2,Yes,Yes,Success,Yes,Neutral,Yes
+CUST0282,7,Yes,Yes,Success,Yes,Negative,Yes
+CUST0283,6,Yes,Yes,Not Attempted,No,Neutral,No
+CUST0284,2,Yes,No,Not Attempted,No,Positive,No
+CUST0285,8,No,No,Not Attempted,No,Positive,No
+CUST0286,3,No,No,Not Attempted,No,Product Confusion,No
+CUST0287,5,Yes,Yes,Success,No,Positive,Yes
+CUST0288,9,No,No,Not Attempted,No,Positive,No
+CUST0289,9,Yes,Yes,Failed,No,Negative,No
+CUST0290,6,No,No,Not Attempted,No,Negative,No
+CUST0291,3,No,No,Not Attempted,No,Neutral,No
+CUST0292,6,Yes,Yes,Success,No,Negative,Yes
+CUST0293,9,Yes,Yes,Success,No,Product Confusion,Yes
+CUST0294,2,Yes,Yes,Failed,No,Neutral,No
+CUST0295,5,No,No,Not Attempted,Yes,Positive,No
+CUST0296,2,Yes,Yes,Success,No,Neutral,Yes
+CUST0297,2,No,No,Not Attempted,No,Positive,No
+CUST0298,7,Yes,No,Not Attempted,Yes,Negative,No
+CUST0299,9,Yes,Yes,Success,Yes,Neutral,Yes
+CUST0300,4,Yes,Yes,Success,No,Product Confusion,Yes
+CUST0301,4,No,No,Not Attempted,No,Positive,No
+CUST0302,4,No,No,Not Attempted,No,Negative,No
+CUST0303,7,Yes,Yes,Success,No,Product Confusion,Yes
+CUST0304,4,Yes,No,Not Attempted,No,Product Confusion,No
+CUST0305,7,Yes,Yes,Success,No,Product Confusion,Yes
+CUST0306,9,No,No,Not Attempted,No,Product Confusion,No
+CUST0307,1,Yes,No,Not Attempted,No,Negative,No
+CUST0308,4,Yes,Yes,Success,No,Neutral,Yes
+CUST0309,5,Yes,Yes,Failed,Yes,Positive,No
+CUST0310,6,Yes,Yes,Success,Yes,Neutral,Yes
+CUST0311,9,Yes,No,Not Attempted,Yes,Positive,No
+CUST0312,2,Yes,Yes,Success,No,Product Confusion,Yes
+CUST0313,3,Yes,Yes,Not Attempted,No,Product Confusion,No
+CUST0314,8,Yes,Yes,Success,No,Negative,Yes
+CUST0315,4,Yes,No,Not Attempted,No,Product Confusion,No
+CUST0316,5,Yes,Yes,Success,No,Neutral,Yes
+CUST0317,6,Yes,Yes,Success,No,Product Confusion,No
+CUST0318,8,Yes,Yes,Not Attempted,No,Negative,No
+CUST0319,9,Yes,Yes,Success,Yes,Product Confusion,Yes
+CUST0320,8,No,No,Not Attempted,No,Positive,No
+CUST0321,7,Yes,Yes,Not Attempted,No,Product Confusion,No
+CUST0322,1,No,No,Not Attempted,No,Neutral,No
+CUST0323,6,Yes,No,Not Attempted,Yes,Product Confusion,No
+CUST0324,6,Yes,Yes,Success,No,Positive,Yes
+CUST0325,5,Yes,Yes,Success,No,Neutral,Yes
+CUST0326,4,No,No,Not Attempted,Yes,Neutral,No
+CUST0327,6,Yes,Yes,Success,No,Positive,Yes
+CUST0328,3,Yes,Yes,Success,Yes,Neutral,Yes
+CUST0329,9,Yes,Yes,Success,No,Neutral,Yes
+CUST0330,9,Yes,Yes,Success,Yes,Product Confusion,Yes
+CUST0331,6,No,No,Not Attempted,No,Negative,No
+CUST0332,9,No,No,Not Attempted,No,Neutral,No
+CUST0333,8,Yes,Yes,Success,No,Product Confusion,Yes
+CUST0334,4,Yes,Yes,Success,No,Product Confusion,Yes
+CUST0335,7,Yes,Yes,Failed,No,Neutral,No
+CUST0336,2,Yes,Yes,Not Attempted,Yes,Negative,No
+CUST0337,5,Yes,Yes,Success,Yes,Product Confusion,Yes
+CUST0338,4,No,No,Not Attempted,No,Negative,No
+CUST0339,4,Yes,Yes,Failed,No,Positive,No
+CUST0340,4,Yes,Yes,Success,No,Negative,Yes
+CUST0341,5,Yes,No,Not Attempted,Yes,Neutral,No
+CUST0342,5,Yes,Yes,Failed,Yes,Negative,No
+CUST0343,5,Yes,Yes,Success,No,Positive,No
+CUST0344,4,Yes,Yes,Success,No,Positive,Yes
+CUST0345,4,No,No,Not Attempted,Yes,Neutral,No
+CUST0346,8,No,No,Not Attempted,No,Positive,No
+CUST0347,6,Yes,No,Not Attempted,Yes,Product Confusion,No
+CUST0348,1,Yes,No,Not Attempted,No,Product Confusion,No
+CUST0349,1,No,No,Not Attempted,Yes,Product Confusion,No
+CUST0350,8,Yes,Yes,Success,No,Negative,Yes
+CUST0351,1,Yes,Yes,Success,No,Positive,Yes
+CUST0352,8,Yes,Yes,Success,Yes,Product Confusion,Yes
+CUST0353,1,No,No,Not Attempted,No,Neutral,No
+CUST0354,4,Yes,No,Not Attempted,No,Product Confusion,No
+CUST0355,3,Yes,Yes,Success,No,Neutral,Yes
+CUST0356,1,Yes,No,Not Attempted,No,Neutral,No
+CUST0357,2,Yes,Yes,Success,No,Negative,Yes
+CUST0358,2,Yes,Yes,Success,No,Product Confusion,Yes
+CUST0359,2,Yes,Yes,Not Attempted,Yes,Positive,No
+CUST0360,8,Yes,Yes,Success,Yes,Positive,No
+CUST0361,3,No,No,Not Attempted,No,Negative,No
+CUST0362,7,No,No,Not Attempted,No,Negative,No
+CUST0363,2,Yes,Yes,Not Attempted,No,Neutral,No
+CUST0364,7,Yes,Yes,Success,No,Product Confusion,Yes
+CUST0365,2,Yes,Yes,Success,No,Negative,No
+CUST0366,8,Yes,Yes,Failed,No,Negative,No
+CUST0367,6,Yes,Yes,Failed,No,Product Confusion,No
+CUST0368,5,Yes,Yes,Success,No,Positive,Yes
+CUST0369,4,Yes,Yes,Failed,Yes,Neutral,No
+CUST0370,5,No,No,Not Attempted,No,Negative,No
+CUST0371,2,Yes,No,Not Attempted,No,Neutral,No
+CUST0372,6,No,No,Not Attempted,Yes,Positive,No
+CUST0373,2,No,No,Not Attempted,No,Product Confusion,No
+CUST0374,3,No,No,Not Attempted,No,Negative,No
+CUST0375,5,Yes,Yes,Success,Yes,Neutral,Yes
+CUST0376,5,Yes,Yes,Success,Yes,Product Confusion,Yes
+CUST0377,9,Yes,Yes,Failed,No,Negative,No
+CUST0378,8,Yes,Yes,Success,No,Neutral,Yes
+CUST0379,2,Yes,Yes,Success,Yes,Product Confusion,Yes
+CUST0380,6,Yes,No,Not Attempted,No,Positive,No
+CUST0381,4,Yes,Yes,Success,Yes,Product Confusion,Yes
+CUST0382,9,No,No,Not Attempted,No,Positive,No
+CUST0383,6,Yes,No,Not Attempted,Yes,Neutral,No
+CUST0384,7,Yes,Yes,Success,No,Positive,Yes
+CUST0385,1,Yes,Yes,Success,No,Negative,No
+CUST0386,3,Yes,No,Not Attempted,No,Positive,No
+CUST0387,4,No,No,Not Attempted,No,Positive,No
+CUST0388,4,Yes,Yes,Success,No,Positive,Yes
+CUST0389,4,No,No,Not Attempted,Yes,Product Confusion,No
+CUST0390,9,No,No,Not Attempted,No,Product Confusion,No
+CUST0391,5,Yes,Yes,Success,Yes,Product Confusion,Yes
+CUST0392,8,No,No,Not Attempted,No,Negative,No
+CUST0393,9,No,No,Not Attempted,Yes,Positive,No
+CUST0394,4,Yes,Yes,Not Attempted,Yes,Product Confusion,No
+CUST0395,2,Yes,Yes,Failed,Yes,Product Confusion,No
+CUST0396,4,Yes,No,Not Attempted,No,Neutral,No
+CUST0397,8,Yes,Yes,Not Attempted,No,Negative,No
+CUST0398,7,Yes,Yes,Success,No,Positive,No
+CUST0399,9,Yes,Yes,Success,No,Positive,Yes
+CUST0400,1,No,No,Not Attempted,Yes,Product Confusion,No
+CUST0401,9,No,No,Not Attempted,No,Neutral,No
+CUST0402,6,Yes,No,Not Attempted,No,Positive,No
+CUST0403,2,Yes,Yes,Success,No,Negative,Yes
+CUST0404,6,Yes,No,Not Attempted,Yes,Negative,No
+CUST0405,3,Yes,No,Not Attempted,Yes,Negative,No
+CUST0406,5,Yes,Yes,Failed,No,Product Confusion,No
+CUST0407,8,No,No,Not Attempted,No,Product Confusion,No
+CUST0408,9,Yes,No,Not Attempted,No,Neutral,No
+CUST0409,9,Yes,Yes,Success,No,Negative,Yes
+CUST0410,4,Yes,Yes,Success,Yes,Product Confusion,Yes
+CUST0411,8,Yes,No,Not Attempted,No,Positive,No
+CUST0412,8,No,No,Not Attempted,No,Product Confusion,No
+CUST0413,8,Yes,Yes,Success,No,Positive,Yes
+CUST0414,3,No,No,Not Attempted,Yes,Neutral,No
+CUST0415,1,Yes,Yes,Success,No,Positive,Yes
+CUST0416,4,No,No,Not Attempted,No,Negative,No
+CUST0417,9,No,No,Not Attempted,No,Product Confusion,No
+CUST0418,1,Yes,No,Not Attempted,No,Positive,No
+CUST0419,2,Yes,No,Not Attempted,No,Negative,No
+CUST0420,5,Yes,Yes,Success,Yes,Positive,Yes
+CUST0421,3,Yes,No,Not Attempted,No,Neutral,No
+CUST0422,6,No,No,Not Attempted,No,Negative,No
+CUST0423,2,No,No,Not Attempted,No,Positive,No
+CUST0424,8,Yes,No,Not Attempted,No,Neutral,No
+CUST0425,5,Yes,Yes,Success,No,Negative,Yes
+CUST0426,2,No,No,Not Attempted,No,Product Confusion,No
+CUST0427,6,No,No,Not Attempted,No,Neutral,No
+CUST0428,3,Yes,Yes,Success,Yes,Negative,Yes
+CUST0429,7,Yes,Yes,Not Attempted,Yes,Product Confusion,No
+CUST0430,3,Yes,Yes,Success,Yes,Positive,Yes
+CUST0431,5,Yes,No,Not Attempted,No,Negative,No
+CUST0432,9,No,No,Not Attempted,No,Neutral,No
+CUST0433,3,No,No,Not Attempted,No,Negative,No
+CUST0434,2,Yes,Yes,Failed,No,Negative,No
+CUST0435,3,No,No,Not Attempted,Yes,Product Confusion,No
+CUST0436,1,Yes,Yes,Not Attempted,No,Product Confusion,No
+CUST0437,9,Yes,No,Not Attempted,No,Positive,No
+CUST0438,4,No,No,Not Attempted,No,Positive,No
+CUST0439,7,Yes,Yes,Success,Yes,Product Confusion,Yes
+CUST0440,8,Yes,Yes,Success,No,Positive,Yes
+CUST0441,3,Yes,Yes,Success,No,Neutral,Yes
+CUST0442,9,Yes,Yes,Not Attempted,No,Product Confusion,No
+CUST0443,1,Yes,Yes,Success,No,Positive,Yes
+CUST0444,5,Yes,Yes,Success,No,Positive,Yes
+CUST0445,4,No,No,Not Attempted,Yes,Product Confusion,No
+CUST0446,1,Yes,Yes,Success,No,Negative,No
+CUST0447,9,Yes,Yes,Success,No,Positive,No
+CUST0448,3,Yes,Yes,Success,No,Neutral,Yes
+CUST0449,2,Yes,Yes,Not Attempted,No,Neutral,No
+CUST0450,6,No,No,Not Attempted,Yes,Positive,No
+CUST0451,6,Yes,Yes,Success,No,Positive,No
+CUST0452,3,Yes,Yes,Success,No,Neutral,Yes
+CUST0453,1,Yes,Yes,Success,No,Positive,Yes
+CUST0454,5,Yes,Yes,Success,No,Positive,No
+CUST0455,1,Yes,Yes,Success,No,Positive,Yes
+CUST0456,3,Yes,No,Not Attempted,Yes,Product Confusion,No
+CUST0457,3,Yes,No,Not Attempted,No,Product Confusion,No
+CUST0458,1,No,No,Not Attempted,No,Neutral,No
+CUST0459,5,Yes,Yes,Success,Yes,Negative,Yes
+CUST0460,4,Yes,Yes,Success,No,Negative,Yes
+CUST0461,8,No,No,Not Attempted,Yes,Neutral,No
+CUST0462,3,Yes,No,Not Attempted,No,Positive,No
+CUST0463,2,No,No,Not Attempted,No,Neutral,No
+CUST0464,2,Yes,Yes,Success,No,Positive,Yes
+CUST0465,2,Yes,No,Not Attempted,No,Neutral,No
+CUST0466,1,Yes,Yes,Success,No,Positive,Yes
+CUST0467,5,No,No,Not Attempted,Yes,Positive,No
+CUST0468,7,No,No,Not Attempted,Yes,Positive,No
+CUST0469,6,No,No,Not Attempted,No,Positive,No
+CUST0470,7,Yes,No,Not Attempted,No,Product Confusion,No
+CUST0471,2,Yes,Yes,Success,Yes,Negative,Yes
+CUST0472,9,Yes,Yes,Success,Yes,Negative,Yes
+CUST0473,4,Yes,No,Not Attempted,No,Negative,No
+CUST0474,2,Yes,Yes,Success,No,Neutral,Yes
+CUST0475,5,Yes,No,Not Attempted,No,Neutral,No
+CUST0476,1,Yes,Yes,Not Attempted,Yes,Product Confusion,No
+CUST0477,3,No,No,Not Attempted,No,Negative,No
+CUST0478,6,No,No,Not Attempted,No,Negative,No
+CUST0479,2,Yes,Yes,Success,No,Positive,Yes
+CUST0480,5,Yes,Yes,Not Attempted,No,Positive,No
+CUST0481,4,Yes,No,Not Attempted,No,Positive,No
+CUST0482,5,Yes,Yes,Success,No,Negative,Yes
+CUST0483,2,Yes,Yes,Success,No,Product Confusion,Yes
+CUST0484,7,Yes,Yes,Success,Yes,Neutral,No
+CUST0485,4,Yes,No,Not Attempted,No,Product Confusion,No
+CUST0486,6,Yes,Yes,Success,Yes,Positive,Yes
+CUST0487,5,Yes,Yes,Not Attempted,No,Negative,No
+CUST0488,6,Yes,No,Not Attempted,Yes,Negative,No
+CUST0489,7,Yes,No,Not Attempted,No,Neutral,No
+CUST0490,6,Yes,Yes,Not Attempted,No,Product Confusion,No
+CUST0491,6,Yes,Yes,Success,No,Negative,Yes
+CUST0492,9,Yes,Yes,Failed,No,Product Confusion,No
+CUST0493,3,Yes,Yes,Failed,No,Negative,No
+CUST0494,9,Yes,Yes,Success,Yes,Negative,Yes
+CUST0495,6,Yes,Yes,Not Attempted,Yes,Negative,No
+CUST0496,2,Yes,Yes,Success,Yes,Neutral,Yes
+CUST0497,5,Yes,No,Not Attempted,No,Product Confusion,No
+CUST0498,9,No,No,Not Attempted,No,Neutral,No
+CUST0499,8,No,No,Not Attempted,Yes,Neutral,No
+CUST0500,7,Yes,Yes,Success,Yes,Product Confusion,Yes

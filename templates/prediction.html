@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Risk Prediction - ShopSense AI</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='css/prediction.css') }}">
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+
+<body>
+
+<div class="page-container">
+
+    <header class="topbar">
+        <h2>🛍️ ShopSense <span>AI</span></h2>
+        <a href="/dashboard">← Dashboard</a>
+    </header>
+
+    <section class="heading">
+        <h1>📊 Customer Drop-off Risk Prediction</h1>
+        <p>Identify customers who may leave without completing purchases.</p>
+    </section>
+
+    <section class="risk-cards">
+
+        <div class="risk-card low">
+            <h3>🟢 Low Risk</h3>
+            <h2 id="lowCount">0</h2>
+            <p>Low probability of drop-off</p>
+        </div>
+
+        <div class="risk-card medium">
+            <h3>🟡 Medium Risk</h3>
+            <h2 id="mediumCount">0</h2>
+            <p>Customers requiring attention</p>
+        </div>
+
+        <div class="risk-card high">
+            <h3>🔴 High Risk</h3>
+            <h2 id="highCount">0</h2>
+            <p>High probability of drop-off</p>
+        </div>
+
+    </section>
+
+    <section class="prediction-layout">
+
+        <div class="chart-panel">
+            <h2>Risk Distribution</h2>
+
+            <div class="chart-box">
+                <canvas id="predictionChart"></canvas>
+            </div>
+        </div>
+
+        <div class="chart-panel">
+            <h2>Risk Analysis</h2>
+
+            <div id="riskSummary">
+                Loading risk analysis...
+            </div>
+        </div>
+
+    </section>
+
+    <section class="table-panel">
+
+        <h2>Customer Risk Report</h2>
+
+        <input type="text"
+               id="searchRisk"
+               placeholder="Search customer ID...">
+
+        <div class="table-wrapper">
+
+            <table>
+
+                <thead>
+                    <tr>
+                        <th>Customer ID</th>
+                        <th>Risk Score</th>
+                        <th>Risk Level</th>
+                        <th>Risk Reasons</th>
+                    </tr>
+                </thead>
+
+                <tbody id="predictionTable">
+                    <tr>
+                        <td colspan="4">Loading predictions...</td>
+                    </tr>
+                </tbody>
+
+            </table>
+
+        </div>
+
+    </section>
+
+</div>
+
+<script src="{{ url_for('static', filename='js/prediction.js') }}"></script>
+
+</body>
+</html>

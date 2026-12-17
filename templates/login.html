@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>ShopSense AI | Login</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='css/login.css') }}?v=5">
+</head>
+
+<body>
+
+<div class="login-wrapper">
+
+    <!-- LEFT IMAGE SECTION -->
+    <section class="hero-section">
+
+        <div class="hero-overlay"></div>
+
+        <div class="hero-content">
+
+            <div class="brand">
+                <div class="brand-logo">S</div>
+                <h2>ShopSense <span>AI</span></h2>
+            </div>
+
+            <div class="tagline">
+                AI-POWERED CUSTOMER INTELLIGENCE
+            </div>
+
+            <h1>
+                Understand Your Customers.
+                <span>Transform Every Journey.</span>
+            </h1>
+
+            <p class="hero-description">
+                Discover customer friction, predict shopping drop-offs
+                and turn lost opportunities into successful conversions
+                with intelligent AI.
+            </p>
+
+            <div class="features">
+
+                <div class="feature">
+                    <span>✦</span>
+                    AI Friction Detection
+                </div>
+
+                <div class="feature">
+                    <span>✦</span>
+                    Smart Risk Prediction
+                </div>
+
+                <div class="feature">
+                    <span>✦</span>
+                    Intelligent Recovery
+                </div>
+
+            </div>
+
+            <!-- EXPLORE MORE BUTTON -->
+            <div class="explore-more">
+                <a href="{{ url_for('about') }}" class="explore-button">
+                    Explore More <span>→</span>
+                </a>
+            </div>
+
+            <div class="hero-footer">
+                Smarter Insights. Better Shopping Experiences.
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- RIGHT LOGIN SECTION -->
+    <section class="form-section">
+
+        <div class="login-card">
+
+            <div class="login-icon">✦</div>
+
+            <h1>Welcome Back!</h1>
+
+            <p class="subtitle">
+                Sign in to access your AI analytics dashboard.
+            </p>
+
+            <form id="loginForm">
+
+                <div class="form-group">
+
+                    <label for="email">Email Address</label>
+
+                    <input
+                        type="email"
+                        id="email"
+                        placeholder="Enter your email"
+                        required>
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label for="password">Password</label>
+
+                    <div class="password-box">
+
+                        <input
+                            type="password"
+                            id="password"
+                            placeholder="Enter your password"
+                            required>
+
+                        <button type="button" id="togglePassword">
+                            Show
+                        </button>
+
+                    </div>
+
+                </div>
+
+
+                <div class="remember-row">
+
+                    <label class="remember">
+                        <input type="checkbox" id="remember">
+                        Remember me
+                    </label>
+
+                    <a href="#" onclick="return false;">
+                        Forgot Password?
+                    </a>
+
+                </div>
+
+
+                <button type="submit" class="signin-button">
+                    Sign In <span>→</span>
+                </button>
+
+                <p id="loginMessage"></p>
+
+            </form>
+
+            <div class="security">
+                🔒 SECURE AI ANALYTICS PLATFORM
+            </div>
+
+            <div class="powered">
+                Powered by <strong>ShopSense AI</strong>
+            </div>
+
+        </div>
+
+    </section>
+
+</div>
+
+<script src="{{ url_for('static', filename='js/script.js') }}?v=5"></script>
+
+</body>
+</html>

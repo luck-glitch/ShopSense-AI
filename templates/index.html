@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>ShopSense AI - Dashboard</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='css/style.css') }}?v=10">
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+
+<body>
+
+<div class="dashboard-layout">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+
+        <div class="logo-area">
+            <div class="logo-icon">🛍️</div>
+            <div>
+                <h2>ShopSense AI</h2>
+                <p>AI Customer Intelligence</p>
+            </div>
+        </div>
+
+        <nav class="sidebar-menu">
+
+            <a href="/dashboard" class="active">
+                <span>⌂</span> Dashboard
+            </a>
+
+            <a href="/journey">
+                <span>▥</span> Journey Tracking
+            </a>
+
+            <a href="/friction">
+                <span>⌕</span> Friction Detection
+            </a>
+
+            <a href="/prediction">
+                <span>🛡️</span> Drop-off Prediction
+            </a>
+
+            <a href="/recovery">
+                <span>💡</span> Recovery Recommendations
+            </a>
+
+            <a href="/assistant">
+                <span>🤖</span> AI Recovery Assistant
+            </a>
+
+            <a href="/journey">
+                <span>👥</span> Customers
+            </a>
+
+            <a href="/friction">
+                <span>▧</span> Reports & Analytics
+            </a>
+
+            <a href="/login">
+                <span>⚙</span> Logout
+            </a>
+
+        </nav>
+
+        <div class="sidebar-promo">
+
+            <h3>Smarter Insights.<br>Better Shopping Experiences.</h3>
+
+            <div class="promo-image">🤖 🛍️</div>
+
+            <a href="/assistant">Explore More →</a>
+
+        </div>
+
+    </aside>
+
+
+    <!-- MAIN CONTENT -->
+    <main class="main-content">
+
+        <!-- TOPBAR -->
+        <header class="topbar">
+
+            <div class="search-box">
+                <span>⌕</span>
+                <input type="text" id="customerSearch"
+                       placeholder="Search customers, products...">
+            </div>
+
+            <div class="profile-area">
+
+                <div class="notification">
+                    🔔 <span>3</span>
+                </div>
+
+                <div class="profile-avatar">👩🏻</div>
+
+                <div>
+                    <h4>Admin</h4>
+                    <p>ShopSense User</p>
+                </div>
+
+            </div>
+
+        </header>
+
+
+        <!-- WELCOME BANNER -->
+        <section class="welcome-banner">
+
+            <div class="welcome-text">
+
+                <h1>Welcome back! 👋</h1>
+
+                <p>
+                    Here's what's happening with your customers today.
+                </p>
+
+            </div>
+
+            <div class="banner-shopping">
+                🛒 🛍️ 🎁
+            </div>
+
+            <div class="banner-button">
+                <h3>↗ Grow Your Sales</h3>
+                <p>with AI Insights</p>
+            </div>
+
+        </section>
+
+
+        <!-- STATISTICS -->
+        <section class="stats-grid">
+
+            <div class="stat-card customer-card">
+
+                <div class="stat-icon">👥</div>
+
+                <div>
+                    <p>Total Customers</p>
+                    <h2 id="totalCustomers">Loading...</h2>
+                    <small>Customer records</small>
+                </div>
+
+            </div>
+
+
+            <div class="stat-card cart-card">
+
+                <div class="stat-icon">🛒</div>
+
+                <div>
+                    <p>Cart Abandonment</p>
+                    <h2 id="abandonment">Loading...</h2>
+                    <small>Abandoned carts</small>
+                </div>
+
+            </div>
+
+
+            <div class="stat-card conversion-card">
+
+                <div class="stat-icon">✓</div>
+
+                <div>
+                    <p>Conversion Rate</p>
+                    <h2 id="conversion">Loading...</h2>
+                    <small>Successful purchases</small>
+                </div>
+
+            </div>
+
+
+            <div class="stat-card risk-card">
+
+                <div class="stat-icon">⚠</div>
+
+                <div>
+                    <p>High-Risk Journeys</p>
+                    <h2 id="highRisk">Loading...</h2>
+                    <small>Customers needing attention</small>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- MIDDLE SECTION -->
+        <section class="middle-grid">
+
+            <!-- ANALYTICS CHART -->
+            <div class="panel analytics-panel">
+
+                <div class="panel-heading">
+                    <h3>📊 Customer Analytics Dashboard</h3>
+                    <span class="badge">Live Dataset</span>
+                </div>
+
+                <div class="chart-container">
+                    <canvas id="analyticsChart"></canvas>
+                </div>
+
+            </div>
+
+
+            <!-- FUNNEL -->
+            <div class="panel funnel-panel">
+
+                <h3>🔻 Customer Journey Funnel</h3>
+
+                <div class="funnel-content">
+
+                    <div class="funnel">
+
+                        <div class="funnel-stage stage-one">
+                            <span>Product Views</span>
+                            <strong id="viewsValue">0</strong>
+                        </div>
+
+                        <div class="funnel-stage stage-two">
+                            <span>Add to Cart</span>
+                            <strong id="cartValue">0</strong>
+                        </div>
+
+                        <div class="funnel-stage stage-three">
+                            <span>Checkout</span>
+                            <strong id="checkoutValue">0</strong>
+                        </div>
+
+                        <div class="funnel-stage stage-four">
+                            <span>Purchase</span>
+                            <strong id="purchaseValue">0</strong>
+                        </div>
+
+                    </div>
+
+                    <div class="funnel-rate">
+                        <h1 id="funnelConversion">0%</h1>
+                        <p>Conversion<br>Rate</p>
+                        <div class="success-bag">🛍️</div>
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- FRICTION DETECTION -->
+            <div class="panel friction-panel">
+
+                <div class="panel-heading">
+                    <h3>🔍 AI Friction Detection</h3>
+                    <a href="/friction">View Details →</a>
+                </div>
+
+                <div id="frictionList">
+
+                    <p>Loading friction data...</p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- BOTTOM SECTION -->
+        <section class="bottom-grid">
+
+            <!-- RISK PREDICTION -->
+            <div class="panel risk-panel">
+
+                <div class="panel-heading">
+                    <h3>🛡️ Drop-off Risk Prediction</h3>
+                    <a href="/prediction">View All →</a>
+                </div>
+
+                <div class="risk-content">
+
+                    <div class="risk-chart">
+                        <canvas id="riskChart"></canvas>
+                        <div class="risk-center">
+                            <strong>Risk</strong>
+                            <span>Analysis</span>
+                        </div>
+                    </div>
+
+                    <div class="risk-legend">
+
+                        <p><span class="dot low"></span> Low Risk <b id="lowRisk">0</b></p>
+
+                        <p><span class="dot medium"></span> Medium Risk <b id="mediumRisk">0</b></p>
+
+                        <p><span class="dot high"></span> High Risk <b id="highRiskLegend">0</b></p>
+
+                    </div>
+
+                </div>
+
+                <div class="risk-warning">
+                    ⚠ <span id="riskWarning">Calculating customer risk...</span>
+                </div>
+
+            </div>
+
+
+            <!-- RECOVERY RECOMMENDATIONS -->
+            <div class="panel recovery-panel">
+
+                <div class="panel-heading">
+                    <h3>💡 Recovery Recommendations</h3>
+                    <a href="/recovery">View All →</a>
+                </div>
+
+                <div class="recovery-cards" id="recoveryList">
+
+                    <p>Loading recommendations...</p>
+
+                </div>
+
+            </div>
+
+
+            <!-- AI ASSISTANT -->
+            <div class="panel assistant-panel">
+
+                <div class="panel-heading">
+                    <h3>🤖 AI Recovery Assistant</h3>
+                    <span class="online">● Online</span>
+                </div>
+
+                <div class="chat-messages" id="chatMessages">
+
+                    <div class="bot-message">
+                        Hello! 👋 I'm your ShopSense AI assistant.
+                        Ask me about customer journeys, payment issues,
+                        delivery concerns or cart abandonment.
+                    </div>
+
+                </div>
+
+                <form id="chatForm" class="chat-input">
+
+                    <input type="text"
+                           id="chatQuestion"
+                           placeholder="Ask anything..."
+                           required>
+
+                    <button type="submit">➤</button>
+
+                </form>
+
+            </div>
+
+        </section>
+
+        <footer>
+            © 2026 ShopSense AI | Customer Intelligence Platform
+        </footer>
+
+    </main>
+
+</div>
+
+<script src="{{ url_for('static', filename='js/charts.js') }}?v=10"></script>
+
+</body>
+</html>

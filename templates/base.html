@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>ShopSense AI</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='css/style.css') }}">
+
+    {% block extra_css %}{% endblock %}
+</head>
+
+<body>
+
+    <!-- Navigation Bar -->
+    <header class="navbar">
+
+        <div class="brand">
+            🛍️ ShopSense <span>AI</span>
+        </div>
+
+        <nav>
+            <a href="/">Dashboard</a>
+            <a href="/journey">Journey Tracking</a>
+            <a href="/friction">Friction Detection</a>
+            <a href="/prediction">Risk Prediction</a>
+            <a href="/recovery">Recovery</a>
+            <a href="/assistant">AI Assistant</a>
+        </nav>
+
+    </header>
+
+    <!-- Main Content -->
+    <main class="main-content">
+
+        {% block content %}
+
+        {% endblock %}
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 ShopSense AI | Customer Journey Intelligence</p>
+    </footer>
+
+    {% block extra_js %}{% endblock %}
+
+</body>
+</html>

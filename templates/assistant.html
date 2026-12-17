@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ShopSense AI - Recovery Assistant</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/assistant.css') }}">
+</head>
+<body>
+
+<div class="assistant-container">
+
+    <header class="assistant-header">
+        <div>
+            <h1>🤖 AI Recovery Assistant</h1>
+            <p>Your intelligent customer recovery companion</p>
+        </div>
+        <span class="online-status">● Online</span>
+    </header>
+
+    <div class="welcome-card">
+        <div class="robot">🤖</div>
+        <h2>Hello! How can I help you?</h2>
+        <p>Ask me anything about customer journeys, friction detection and recovery strategies.</p>
+    </div>
+
+    <div class="suggestions">
+        <button onclick="askQuestion('Why are customers abandoning carts?')">
+            🛒 Cart Abandonment
+        </button>
+
+        <button onclick="askQuestion('How can I reduce payment failures?')">
+            💳 Payment Problems
+        </button>
+
+        <button onclick="askQuestion('How can I improve customer conversion?')">
+            📈 Improve Conversion
+        </button>
+
+        <button onclick="askQuestion('Explain customer risk levels')">
+            ⚠️ Customer Risk
+        </button>
+    </div>
+
+    <div class="chat-box" id="chatBox">
+        <div class="message bot-message">
+            <span>🤖</span>
+            <p>Welcome to ShopSense AI! Select a suggestion or type your question below.</p>
+        </div>
+    </div>
+
+    <div class="chat-input-area">
+        <input
+            type="text"
+            id="chatInput"
+            placeholder="Ask your question here..."
+            onkeydown="if(event.key === 'Enter') sendMessage()"
+        >
+        <button onclick="sendMessage()">Send ➤</button>
+    </div>
+
+    <a href="/" class="back-button">← Back to Dashboard</a>
+
+</div>
+
+<script src="{{ url_for('static', filename='js/assistant.js') }}"></script>
+</body>
+</html>

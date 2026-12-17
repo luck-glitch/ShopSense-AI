@@ -1,0 +1,168 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+    background: #f5f2fc;
+    color: #30204e;
+}
+
+.page-container {
+    padding: 30px 5%;
+}
+
+.topbar {
+    background: white;
+    padding: 20px;
+    border-radius: 15px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.topbar span {
+    color: #8148e5;
+}
+
+.topbar a {
+    color: #7540d2;
+    text-decoration: none;
+}
+
+.heading {
+    margin: 35px 0;
+}
+
+.heading h1 {
+    font-size: 28px;
+}
+
+.heading p {
+    color: #888;
+    margin-top: 10px;
+}
+
+.recovery-banner {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: linear-gradient(100deg, #7544df, #c16de8);
+    padding: 35px;
+    color: white;
+    border-radius: 18px;
+}
+
+.recovery-banner h2 {
+    font-size: 23px;
+}
+
+.recovery-banner p {
+    margin-top: 12px;
+    font-size: 14px;
+}
+
+.banner-icon {
+    font-size: 55px;
+}
+
+.recommendation-section {
+    margin-top: 35px;
+}
+
+.recommendation-section h2 {
+    margin-bottom: 22px;
+}
+
+.recommendation-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.recommendation-card {
+    background: white;
+    padding: 25px;
+    border-radius: 17px;
+    box-shadow: 0 5px 20px #ddd;
+    border-top: 5px solid #8550e4;
+}
+
+.recommendation-card .icon {
+    font-size: 35px;
+    margin-bottom: 15px;
+}
+
+.recommendation-card h3 {
+    margin-bottom: 12px;
+}
+
+.recommendation-card p {
+    color: #777;
+    font-size: 13px;
+    line-height: 1.7;
+}
+
+.recommendation-card button {
+    background: #7544df;
+    color: white;
+    border: none;
+    padding: 11px 18px;
+    border-radius: 20px;
+    margin-top: 20px;
+    cursor: pointer;
+}
+
+.strategy-panel {
+    background: white;
+    padding: 30px;
+    border-radius: 18px;
+    margin-top: 35px;
+    box-shadow: 0 5px 20px #ddd;
+}
+
+.strategy-panel h2 {
+    margin-bottom: 25px;
+}
+
+.strategy-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.strategy-grid div {
+    padding: 20px;
+    background: #f7f3ff;
+    border-radius: 12px;
+}
+
+.strategy-grid span {
+    font-size: 30px;
+}
+
+.strategy-grid h3 {
+    margin: 12px 0;
+    font-size: 15px;
+}
+
+.strategy-grid p {
+    color: #888;
+    font-size: 12px;
+    line-height: 1.6;
+}
+
+@media(max-width: 850px) {
+    .recommendation-grid,
+    .strategy-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media(max-width: 500px) {
+    .recommendation-grid,
+    .strategy-grid {
+        grid-template-columns: 1fr;
+    }
+}
